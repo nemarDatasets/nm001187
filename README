@@ -1,0 +1,38 @@
+# More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 2
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 2. This deposit contains 12 participant(s); 4 session label(s); 42 EEG recording(s); task(s): occlusion2. Source record: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/5J1FB5.
+EEG dataset collected from healthy, adult participants (age/gender unknown) during simple visual stimulus flash presentations and smoothly moving rotations moving behind an occluding stimulus. Originally analysed using MVPA techniques. Preprint for project available at: https://osf.io/preprints/psyarxiv/v84z5_v1. Experimental code (includes event code description) and analysis scripts available at: https://doi.org/10.5281/zenodo.21698111. Includes:10 full datasets (4 sessions), 2 partial datasets (1 session). Missing data note: sub-09 & 10 only completed session 1 (ses-1), as screened out, not included in manuscript analyses.
+
+This BIDS dataset contains 42 recordings (42 BDF) from 12 subject labels, 70.7 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Patel, Jasmin, Madeline Jarvis, Harrison Nagel. "More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 2". https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/5J1FB5. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 2, https://doi.org/10.7910/DVN/5J1FB5 (CC-BY-4.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1523/jneurosci.1325-26.2026
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 12 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: everything in the 22 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1024.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: not stated in the source metadata converted here.
+
+## At a glance
+
+- 12 participant(s); 4 session(s); 42 EEG recording(s); task(s): occlusion2; device (sidecar): Biosemi; sampling 1024.0 Hz (conversion is signal-identical; details in Conversion above).

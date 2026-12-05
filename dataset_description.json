@@ -1,0 +1,24 @@
+{
+  "Name": "More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 2",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Patel, Jasmin",
+    "Madeline Jarvis",
+    "Harrison Nagel"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.7910/DVN/5J1FB5",
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/5J1FB5"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1523/jneurosci.1325-26.2026",
+    "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/5J1FB5",
+    "https://doi.org/10.31234/osf.io/v84z5_v1"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
