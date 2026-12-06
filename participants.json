@@ -1,5 +1,15 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Participant identifier from upstream Harvard Dataverse file/archive names (sub-01 through sub-12)."
+  },
+  "sessions_completed": {
+    "Description": "Number of experimental EEG sessions completed and present in the deposit (4 full sessions, or 1 screening session for sub-09 and sub-10)."
+  },
+  "analysis_status": {
+    "Description": "Inclusion status in Experiment 2 analyses reported in the Harvard Dataverse release note and Patel et al. (2026).",
+    "Levels": {
+      "included": "Completed all 4 sessions (initial screening session plus 3 experimental sessions; N = 10 final Experiment 2 sample).",
+      "excluded_after_screening": "Completed session 1 (ses-01) screening only and was excluded from subsequent sessions and manuscript MVPA analyses based on session-1 localiser decoding threshold (sub-09 and sub-10)."
+    }
   }
 }

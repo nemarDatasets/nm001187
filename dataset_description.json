@@ -4,21 +4,25 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Patel, Jasmin",
+    "Jasmin Patel",
     "Madeline Jarvis",
     "Harrison Nagel"
   ],
   "SourceDatasets": [
     {
       "DOI": "10.7910/DVN/5J1FB5",
-      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/5J1FB5"
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/5J1FB5",
+      "Version": "1.0"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1523/jneurosci.1325-26.2026",
     "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/5J1FB5",
-    "https://doi.org/10.31234/osf.io/v84z5_v1"
+    "https://github.com/JasminPatelSci/Occlusion"
   ],
-  "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.3",
+  "HowToAcknowledge": "Please cite the Harvard Dataverse Experiment 2 dataset (Patel, Jarvis, & Nagel, 2026, https://doi.org/10.7910/DVN/5J1FB5) and the associated Journal of Neuroscience article (Patel, Turner, Nagel, Jarvis, Robinson, & Hogendoorn, 2026, https://doi.org/10.1523/jneurosci.1325-26.2026).",
+  "EthicsApprovals": [
+    "All data collection was conducted at Queensland University of Technology (ethical approval no.: 6989). All participants had normal or corrected-to-normal vision and provided informed consent. [Queensland University of Technology Human Research Ethics Committee approval no. 6989; Patel et al., 2026, The Journal of Neuroscience, doi:10.1523/jneurosci.1325-26.2026]"
+  ]
 }

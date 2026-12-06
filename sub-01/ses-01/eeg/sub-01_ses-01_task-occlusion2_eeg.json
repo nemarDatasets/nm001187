@@ -1,18 +1,29 @@
 {
   "TaskName": "occlusion2",
-  "Manufacturer": "Biosemi",
-  "PowerLineFrequency": "n/a",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 50,
   "SamplingFrequency": 1024.0,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 6526.9990234375,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
-  "EEGGround": "n/a",
-  "EEGPlacementScheme": "n/a",
-  "EEGChannelCount": 72,
+  "EEGReference": "CMS/DRL",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "10-20",
+  "EEGChannelCount": 64,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
-  "MiscChannelCount": 0,
-  "TriggerChannelCount": 1
+  "MiscChannelCount": 8,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Passive-fixation visual localiser flashes (40 polar wedge locations at ~8.6 deg eccentricity, 100 ms on / 100 ms off, occasional purple colour-change target detection) and smoothly rotating wedge motion/occlusion blocks (360 deg/s rotation behind small 108 deg, medium 180 deg, or large 252 deg isoluminant greyscale occluders, or unoccluded disappearance; Experiment 2 of Patel et al., 2026).",
+  "Instructions": "Maintain central fixation on the bullseye-crosshair marker throughout while passively viewing peripheral wedge flashes and smoothly rotating motion/occlusion stimuli, pressing the spacebar upon occasional 100 ms white-to-purple target colour changes.",
+  "ManufacturersModelName": "ActiveTwo",
+  "InstitutionName": "Queensland University of Technology",
+  "InstitutionAddress": "Brisbane, Queensland 4059, Australia",
+  "HardwareFilters": {
+    "AntiAliasingFilter": {
+      "Type": "5th order sinc low-pass",
+      "HighCutoffFrequencyHz": 208.0
+    }
+  }
 }

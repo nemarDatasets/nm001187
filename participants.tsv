@@ -1,13 +1,13 @@
-participant_id
-sub-01
-sub-02
-sub-03
-sub-04
-sub-05
-sub-06
-sub-07
-sub-08
-sub-09
-sub-10
-sub-11
-sub-12
+participant_id	sessions_completed	analysis_status
+sub-01	4	included
+sub-02	4	included
+sub-03	4	included
+sub-04	4	included
+sub-05	4	included
+sub-06	4	included
+sub-07	4	included
+sub-08	4	included
+sub-09	1	excluded_after_screening
+sub-10	1	excluded_after_screening
+sub-11	4	included
+sub-12	4	included

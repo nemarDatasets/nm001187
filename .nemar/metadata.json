@@ -7,7 +7,7 @@
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Patel, Jasmin": {
+    "Jasmin Patel": {
       "orcid": "0009-0008-3779-5472",
       "affiliations": [
         {
@@ -15,8 +15,20 @@
         }
       ]
     },
-    "Madeline Jarvis": {},
-    "Harrison Nagel": {}
+    "Madeline Jarvis": {
+      "affiliations": [
+        {
+          "name": "Queensland University of Technology"
+        }
+      ]
+    },
+    "Harrison Nagel": {
+      "affiliations": [
+        {
+          "name": "Queensland University of Technology"
+        }
+      ]
+    }
   },
   "keywords": [
     {
@@ -50,26 +62,6 @@
       "identifier": "10.1523/jneurosci.1325-26.2026",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.31234/osf.io/v84z5_v1",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001187",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001187",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5281/zenodo.21698111",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
