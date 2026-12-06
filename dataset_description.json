@@ -19,6 +19,6 @@
     "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/5J1FB5",
     "https://doi.org/10.31234/osf.io/v84z5_v1"
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
