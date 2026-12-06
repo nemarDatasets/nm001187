@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 2",
+  "description": "EEG dataset recorded from healthy adult participants viewing simple flashed visual stimuli and smoothly rotating stimuli that moved behind an occluding object. The data were originally analysed with multivariate pattern analysis to examine differential neural offset encoding of occluded objects (Experiment 2). The BIDS deposit contains 42 BioSemi BDF recordings from 12 subject labels across up to 4 sessions, sampled at 1024 Hz.",
+  "methods_description": "EEG was recorded with a BioSemi system at 1024 Hz during flash presentations and rotating stimuli moving behind an occluder. Ten participants completed four sessions and two completed only one session. Recordings were converted to BIDS without altering the signal values.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Patel, Jasmin": {
       "orcid": "0009-0008-3779-5472",
@@ -13,6 +18,28 @@
     "Madeline Jarvis": {},
     "Harrison Nagel": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "occlusion"
+    },
+    {
+      "term": "Visual Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+    },
+    {
+      "term": "multivariate pattern analysis"
+    },
+    {
+      "term": "object offset encoding"
+    },
+    {
+      "term": "motion perception"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/5J1FB5",
@@ -45,14 +72,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 2",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "52.96 GB (43 files)"
   ],
@@ -62,29 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "EEG recordings from healthy adult participants viewing simple flashed visual stimuli and smoothly rotating stimuli that moved behind an occluding object. The dataset (Experiment 2) supports investigation of how the brain encodes the offset of occluded objects, and was originally analysed with multivariate pattern analysis (MVPA). It is a signal-identical BIDS conversion of the original Harvard Dataverse release, comprising 12 subject labels and 42 BDF recordings across up to 4 sessions.",
-  "methods_description": "EEG was recorded with a Biosemi system at 1024 Hz during the occlusion2 task, in which participants viewed flashed stimuli and rotating stimuli passing behind an occluder. Ten participants completed 4 sessions and two completed only session 1. BDF files were copied unmodified, with only header date and patient fields anonymised.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "occlusion"
-    },
-    {
-      "term": "Visual Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
-    },
-    {
-      "term": "multivariate pattern analysis"
-    },
-    {
-      "term": "object offset encoding"
-    },
-    {
-      "term": "motion perception"
-    }
-  ],
-  "source_hash": "a9c045f5ec1b361611f8aca598160e29760ecbec5315a3a367ce323fae9e9561"
+  "source_hash": "93d960d28b52edeace47bc40e315fff3339f0af8fd805070fe52c9668517d56c"
 }
