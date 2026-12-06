@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 2",
-  "description": "EEG recordings from Experiment 2 of a study on how the visual system encodes the offset of moving objects that disappear behind occluders. Participants fixated centrally while viewing flashed localiser wedges and a wedge rotating behind small, medium, or large occluders, with occasional colour-change targets requiring a button press. The BIDS conversion contains 42 BioSemi 64-channel recordings from 12 participants and is a signal-identical conversion of the Harvard Dataverse release.",
-  "methods_description": "EEG was recorded at Queensland University of Technology with a 64-channel BioSemi ActiveTwo system at 1024 Hz, plus 8 external EXG channels and a digital Status trigger channel. Participants viewed a 120 Hz monitor at 60 cm. Static localiser subblocks (wedge flashes at 40 polar locations) were interleaved with rotating wedge motion/occlusion subblocks (360°/s, occluders of 108°, 180° or 252°). Participants pressed a key on 100 ms white-to-purple target colour changes. Triggers were extracted from the Status channel.",
+  "description": "EEG dataset from Experiment 2 of a study on how the human brain encodes the offset of objects that move behind occluders. Twelve participants viewed a wedge flashing at static locations (localiser) and rotating smoothly behind small, medium or large occluders, or disappearing without an occluder, while 64-channel EEG was recorded. The data are released in BIDS format and accompany the Journal of Neuroscience article on differential neural offset encoding of occluded objects.",
+  "methods_description": "EEG was recorded at Queensland University of Technology with a 64-channel BioSemi ActiveTwo system at 1024 Hz, plus 8 external EXG channels and a Status trigger channel. Participants fixated centrally on a 120 Hz monitor. Static localiser subblocks alternated with rotating-wedge subblocks at 360°/s, in which the wedge disappeared behind occluders of 108°, 180° or 252°, or disappeared unoccluded. A speeded button press to occasional colour-change targets kept participants attentive. Sessions were recorded on up to four separate days.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,13 +35,13 @@
       "term": "EEG"
     },
     {
-      "term": "visual occlusion"
+      "term": "occlusion"
+    },
+    {
+      "term": "object offset encoding"
     },
     {
       "term": "motion perception"
-    },
-    {
-      "term": "offset encoding"
     },
     {
       "term": "multivariate pattern analysis"
@@ -62,6 +62,16 @@
       "identifier": "10.1523/jneurosci.1325-26.2026",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001187",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001187",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -78,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bbcf2b78d7a27ef5abb8dff62e53267459db7478766fc68c64f15467dd8deb17"
+  "source_hash": "ee42cd1ff74e75a4531355df573a111007682db4afd2c7bdde9d1805e18e8813"
 }
