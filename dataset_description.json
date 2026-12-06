@@ -25,5 +25,6 @@
   "HowToAcknowledge": "Please cite the Harvard Dataverse Experiment 2 dataset (Patel, Jarvis, & Nagel, 2026, https://doi.org/10.7910/DVN/5J1FB5) and the associated Journal of Neuroscience article (Patel, Turner, Nagel, Jarvis, Robinson, & Hogendoorn, 2026, https://doi.org/10.1523/jneurosci.1325-26.2026).",
   "EthicsApprovals": [
     "All data collection was conducted at Queensland University of Technology (ethical approval no.: 6989). All participants had normal or corrected-to-normal vision and provided informed consent."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001187"
 }
