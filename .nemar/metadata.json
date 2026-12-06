@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 2",
-  "description": "EEG dataset recorded from healthy adult participants viewing simple flashed visual stimuli and smoothly rotating stimuli that moved behind an occluding object. The data were originally analysed with multivariate pattern analysis to examine differential neural offset encoding of occluded objects (Experiment 2). The BIDS deposit contains 42 BioSemi BDF recordings from 12 subject labels across up to 4 sessions, sampled at 1024 Hz.",
-  "methods_description": "EEG was recorded with a BioSemi system at 1024 Hz during flash presentations and rotating stimuli moving behind an occluder. Ten participants completed four sessions and two completed only one session. Recordings were converted to BIDS without altering the signal values.",
+  "description": "EEG recordings from Experiment 2 of a study on how the visual system encodes the offset of moving objects that disappear behind occluders. Participants fixated centrally while viewing flashed localiser wedges and a wedge rotating behind small, medium, or large occluders, with occasional colour-change targets requiring a button press. The BIDS conversion contains 42 BioSemi 64-channel recordings from 12 participants and is a signal-identical conversion of the Harvard Dataverse release.",
+  "methods_description": "EEG was recorded at Queensland University of Technology with a 64-channel BioSemi ActiveTwo system at 1024 Hz, plus 8 external EXG channels and a digital Status trigger channel. Participants viewed a 120 Hz monitor at 60 cm. Static localiser subblocks (wedge flashes at 40 polar locations) were interleaved with rotating wedge motion/occlusion subblocks (360°/s, occluders of 108°, 180° or 252°). Participants pressed a key on 100 ms white-to-purple target colour changes. Triggers were extracted from the Status channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,21 +35,21 @@
       "term": "EEG"
     },
     {
-      "term": "occlusion"
+      "term": "visual occlusion"
     },
     {
-      "term": "Visual Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+      "term": "motion perception"
+    },
+    {
+      "term": "offset encoding"
     },
     {
       "term": "multivariate pattern analysis"
     },
     {
-      "term": "object offset encoding"
-    },
-    {
-      "term": "motion perception"
+      "term": "Visual Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
     }
   ],
   "related_identifiers": [
@@ -61,6 +61,16 @@
     {
       "identifier": "10.1523/jneurosci.1325-26.2026",
       "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001187",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001187",
+      "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -78,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "93d960d28b52edeace47bc40e315fff3339f0af8fd805070fe52c9668517d56c"
+  "source_hash": "bbcf2b78d7a27ef5abb8dff62e53267459db7478766fc68c64f15467dd8deb17"
 }
