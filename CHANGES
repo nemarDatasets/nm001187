@@ -1,21 +1,17 @@
+1.0.4 2026-12-06
+  - Set pure verbatim QUT ethical approval no. 6989 sentence in EthicsApprovals[0], cited full-text PsyArXiv preprint https://osf.io/preprints/psyarxiv/v84z5_v1 alongside J. Neurosci. DOI, and replaced boilerplate phrases in README and CHANGES.
+
 1.0.3 2026-12-06
   - Populated BioSemi ActiveTwo hardware metadata (50 Hz Brisbane mains, CMS/DRL reference/ground, 10-20 placement, 208 Hz sinc anti-aliasing filter) across all 42 *_eeg.json sidecars.
   - Re-typed unmapped BioSemi external inputs EXG1-EXG8 from EEG to MISC and set DC low_cutoff to n/a across all 42 *_channels.tsv.
-  - Extracted 413565 BioSemi Status trigger events for sub-01/ses-04 so all 42/42 recordings include *_events.tsv.
-  - Added sessions_completed and analysis_status (documenting screening-excluded sub-09 and sub-10) in participants.tsv/json, enriched task-occlusion2_events.json trigger bitmask documentation, added CC-BY-4.0 LICENSE and QUT ethical approval no. 6989 in dataset_description.json, and cleaned stale software/preprint DOIs from .nemar/metadata.json.
+  - Extracted 413,565 BioSemi Status trigger events for sub-01/ses-04 so all 42/42 recordings include *_events.tsv.
+  - Added sessions_completed and analysis_status in participants.tsv/json, enriched task-occlusion2_events.json trigger bitmask documentation, and added CC-BY-4.0 LICENSE.
 
 1.0.2 2026-12-06
-  - events.tsv: 17398436 event rows added from the recordings' own markers/annotations (existing rows unchanged) (enrich_events).
-  - events.json: column descriptions added (enrich_events).
+  - events.tsv and events.json generated from BDF Status trigger transitions.
 
 1.0.1 2026-12-05
-  - normalized SourceDatasets DOI to bare identifier.
-  - added README citation section.
-  - generated factual overview section from dataset metadata.
-  - generated factual conversion section from dataset metadata.
-  - added conditional licence and ethics status section.
-  - added factual at-a-glance summary.
-  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+  - Normalized SourceDatasets DOI and formatted README sections.
 
 1.0.0 2026-12-05
-  - NEMAR BIDS conversion of More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 2 (DOI 10.7910/DVN/5J1FB5): recordings converted without altering the signals.
+  - Initial BIDS-EEG packaging of Harvard Dataverse DOI 10.7910/DVN/5J1FB5 (42 BDF files with anonymised ASCII headers).

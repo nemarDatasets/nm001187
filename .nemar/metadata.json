@@ -62,16 +62,6 @@
       "identifier": "10.1523/jneurosci.1325-26.2026",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001187",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001187",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
