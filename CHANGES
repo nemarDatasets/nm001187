@@ -1,3 +1,6 @@
+1.0.5 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.4 2026-12-06
   - Set pure verbatim QUT ethical approval no. 6989 sentence in EthicsApprovals[0], cited full-text PsyArXiv preprint https://osf.io/preprints/psyarxiv/v84z5_v1 alongside J. Neurosci. DOI, and replaced boilerplate phrases in README and CHANGES.
 
